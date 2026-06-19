@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+  <meta name="theme-color" content="#ffc2d4"/>
+  <title>Mi carta para ti 💌</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Lato:wght@300;400&family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100svh;
+      background: linear-gradient(160deg, #ffe4ef 0%, #ffc2d4 50%, #ffb3c6 100%);
+      font-family: 'Lato', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      /* Breathing room top/bottom, respeta notch/barra nav */
+      padding: max(28px, env(safe-area-inset-top)) 14px max(40px, env(safe-area-inset-bottom));
+      overflow-x: hidden;
+    }
+
+    /* Letter card */
+    .letter {
+      position: relative;
+      background: #fffaf9;
+      border-radius: 28px;
+      box-shadow:
+        0 2px 0 #f4b8cc,
+        0 16px 48px rgba(220, 80, 120, 0.2),
+        inset 0 0 50px rgba(255, 220, 235, 0.3);
+      /* Usa todo el ancho disponible en móvil */
+      width: min(520px, 96vw);
+      padding: 36px 26px 44px;
+      animation: revealLetter 1.1s ease 0.2s both;
+    }
+    @keyframes revealLetter {
+      from { opacity: 0; transform: scale(0.93) translateY(18px); }
+      to   { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    /* Decorative top ribbon */
+    .ribbon {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .ribbon-line { flex: 1; height: 1px; background: linear-gradient(to right, transparent, #f4a0be, transparent); }
+    .ribbon-icon { font-size: 1.3rem; }
+
+    /* Date badge */
+    .date-badge {
+      text-align: right;
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.05rem;
+      color: #d47a9a;
+      margin-bottom: 20px;
+      letter-spacing: 0.03em;
+    }
+
+    /* Greeting */
+    .greeting {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 1.9rem;
+      color: #c03f6a;
+      margin-bottom: 18px;
+      line-height: 1.2;
+    }
+
+    /* Body text — tamaño legible en pantalla de 385ppi */
+    .letter-body {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      color: #7a3050;
+      line-height: 1.8;
+    }
+    .letter-body p { margin-bottom: 16px; }
+
+    .quote-block {
+      border-left: 3px solid #f4a0be;
+      padding: 10px 16px;
+      margin: 20px 0;
+      background: #fff0f6;
+      border-radius: 0 12px 12px 0;
+      font-family: 'Dancing Script', cursive;
+      font-size: 1.2rem;
+      color: #c03f6a;
+      line-height: 1.5;
+    }
+
+    .signature-section {
+      margin-top: 28px;
+      text-align: right;
+    }
+    .signature-label {
+      font-size: 0.82rem;
+      color: #d4a0b8;
+      letter-spacing: 0.08em;
+      margin-bottom: 4px;
+    }
+    .signature {
+      font-family: 'Dancing Script', cursive;
+      font-size: 2rem;
+      color: #c03f6a;
+      animation: glow 3s ease-in-out infinite;
+    }
+    @keyframes glow {
+      0%,100% { text-shadow: 0 0 0px #f4a0be; }
+      50%      { text-shadow: 0 0 12px #f4a0be; }
+    }
+
+    .bottom-ribbon {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 30px;
+      font-size: 1.2rem;
+    }
+    .bottom-ribbon span { animation: pop 2s ease-in-out infinite; }
+    .bottom-ribbon span:nth-child(2) { animation-delay: 0.3s; }
+    .bottom-ribbon span:nth-child(3) { animation-delay: 0.6s; }
+    @keyframes pop { 0%,100%{transform:scale(1);} 50%{transform:scale(1.3);} }
+
+    .page-footer {
+      margin-top: 22px;
+      font-size: 0.78rem;
+      color: #e090b0;
+      letter-spacing: 0.05em;
+      text-align: center;
+      padding-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="letter">
+
+  <div class="ribbon">
+    <div class="ribbon-line"></div>
+    <span class="ribbon-icon">⭐</span>
+    <div class="ribbon-line"></div>
+  </div>
+
+  <div class="date-badge">
+    19 de junio, 2026 &nbsp;✨
+  </div>
+
+  <div class="greeting">
+    Mi reina <3
+  </div>
+
+  <div class="letter-body">
+
+    <p>
+      Querida Mary Cielo...
+    </p>
+
+    <p>
+      No tengo palabras suficientes para explicar todo lo que me haces sentir. Pero sí sé
+      que cuando estoy contigo, el mundo entero tiene más color, más calor y más sentido.
+    </p>
+
+    <p>
+      Hoy, en nuestro tercer aniversario, quiero que sepas que sigo pensando en tí todo el día, y todos los días.
+      En la mañana, tarde y noche, agradezco en todo momento que hayas elegido caminar a mi lado durante todo este tiempo <3.
+      Gracias por aguantarme cuando soy tremendo gil y por quererme como nadie más lo haría. 💖
+    </p>
+
+    <p>
+      Contigo me siento querido, y escuchado, lo cual significa mucho para mí. Sigamos construyendo recuerdos, riéndonos de todo,
+      y queriéndonos sin parar. Eres mi lugar favorito en el mundo, mi corazón de melón ❤️.
+    </p>
+
+    <div class="quote-block">
+      "Grábame como un sello sobre tu corazón; llévame como una marca sobre tu brazo. Fuerte es el amor, como la muerte..." <br>
+      - Cantares 8:6
+    </div>
+
+  </div>
+
+  <div class="signature-section">
+    <div class="signature-label">con todo mi cariño,</div>
+    <div class="signature">- Tu Kari 💗</div>
+  </div>
+
+  <div class="bottom-ribbon">
+    <span></span><span>💕</span><span></span>
+  </div>
+
+</div>
+
+<p class="page-footer">3 meses de cariñito y pasión &nbsp;🎂&nbsp; y muchos más por venir❤️</p>
+
+</body>
+</html>
